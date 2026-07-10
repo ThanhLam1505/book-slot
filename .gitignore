@@ -1,0 +1,14 @@
+.vs/
+.git/
+.git-local/
+.git-template-empty/
+.dotnet_home/
+.localappdata/
+bin/
+obj/
+*.user
+bookslots.json
+publish/*
+!publish/BookSlotManager.exe
+!publish/BookSlotManager.dll
+!publish/BookSlotManager.runtimeconfig.json
